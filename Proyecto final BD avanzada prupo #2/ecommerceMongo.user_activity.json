@@ -1,0 +1,187 @@
+[{
+  "_id": {
+    "$oid": "69cc7faad6caca1f7a544d7e"
+  },
+  "user_id": 1,
+  "user_name": "Carlos",
+  "viewed_products": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "searched_products": [
+    "nike",
+    "running shoes"
+  ],
+  "purchase_history": [
+    101,
+    102
+  ],
+  "last_login": "2025-02-01"
+},
+{
+  "_id": {
+    "$oid": "69cc803bd6caca1f7a544d80"
+  },
+  "user_id": 2,
+  "user_name": "Maria",
+  "viewed_products": [
+    2,
+    5,
+    7
+  ],
+  "searched_products": [
+    "adidas",
+    "sports shoes"
+  ],
+  "purchase_history": [
+    103
+  ],
+  "last_login": "2025-02-02"
+},
+{
+  "_id": {
+    "$oid": "69cc8047d6caca1f7a544d82"
+  },
+  "user_id": 3,
+  "user_name": "Luis",
+  "viewed_products": [
+    1,
+    3,
+    8
+  ],
+  "searched_products": [
+    "puma"
+  ],
+  "purchase_history": [
+    104,
+    105
+  ],
+  "last_login": "2025-02-03"
+},
+{
+  "_id": {
+    "$oid": "69cc8054d6caca1f7a544d84"
+  },
+  "user_id": 4,
+  "user_name": "Ana",
+  "viewed_products": [
+    4,
+    6
+  ],
+  "searched_products": [
+    "reebok"
+  ],
+  "purchase_history": [],
+  "last_login": "2025-02-04"
+},
+{
+  "_id": {
+    "$oid": "69cc8066d6caca1f7a544d86"
+  },
+  "user_id": 5,
+  "user_name": "Pedro",
+  "viewed_products": [
+    7,
+    8,
+    9
+  ],
+  "searched_products": [
+    "asics",
+    "running"
+  ],
+  "purchase_history": [
+    106
+  ],
+  "last_login": "2025-02-05"
+},
+{
+  "_id": {
+    "$oid": "69cc8070d6caca1f7a544d88"
+  },
+  "user_id": 6,
+  "user_name": "Laura",
+  "viewed_products": [
+    10,
+    2
+  ],
+  "searched_products": [
+    "vans"
+  ],
+  "purchase_history": [
+    107
+  ],
+  "last_login": "2025-02-06"
+},
+{
+  "_id": {
+    "$oid": "69cc809ad6caca1f7a544d8c"
+  },
+  "user_id": 7,
+  "user_name": "Miguel",
+  "viewed_products": [
+    3,
+    5,
+    6
+  ],
+  "searched_products": [
+    "under armour"
+  ],
+  "purchase_history": [],
+  "last_login": "2025-02-07"
+},
+{
+  "_id": {
+    "$oid": "69cc80a6d6caca1f7a544d8e"
+  },
+  "user_id": 8,
+  "user_name": "Sofia",
+  "viewed_products": [
+    1,
+    9
+  ],
+  "searched_products": [
+    "converse"
+  ],
+  "purchase_history": [
+    108
+  ],
+  "last_login": "2025-02-08"
+},
+{
+  "_id": {
+    "$oid": "69cc80b3d6caca1f7a544d90"
+  },
+  "user_id": 9,
+  "user_name": "Diego",
+  "viewed_products": [
+    2,
+    4,
+    6
+  ],
+  "searched_products": [
+    "new balance"
+  ],
+  "purchase_history": [
+    109
+  ],
+  "last_login": "2025-02-09"
+},
+{
+  "_id": {
+    "$oid": "69cc80c0d6caca1f7a544d92"
+  },
+  "user_id": 10,
+  "user_name": "Camila",
+  "viewed_products": [
+    5,
+    7,
+    8
+  ],
+  "searched_products": [
+    "fila"
+  ],
+  "purchase_history": [],
+  "last_login": "2025-02-10"
+}]

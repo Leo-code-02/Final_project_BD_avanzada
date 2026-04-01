@@ -1,0 +1,230 @@
+[{
+  "_id": {
+    "$oid": "69cc6e5cd6caca1f7a544d68"
+  },
+  "product_id": 1,
+  "product_name": "Nike Air Max",
+  "reviews": [
+    {
+      "user_id": 101,
+      "user_name": "Carlos",
+      "rating": 5,
+      "comment": "Excelente calidad",
+      "date": "2025-01-10"
+    },
+    {
+      "user_id": 102,
+      "user_name": "Maria",
+      "rating": 4,
+      "comment": "Muy cómodos",
+      "date": "2025-01-12"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc6fadd6caca1f7a544d6a"
+  },
+  "product_id": 2,
+  "product_name": "Adidas Ultraboost",
+  "reviews": [
+    {
+      "user_id": 103,
+      "user_name": "Luis",
+      "rating": 5,
+      "comment": "Muy cómodos para correr",
+      "date": "2025-01-15"
+    },
+    {
+      "user_id": 104,
+      "user_name": "Ana",
+      "rating": 4,
+      "comment": "Buen diseño",
+      "date": "2025-01-16"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc6fd1d6caca1f7a544d6c"
+  },
+  "product_id": 3,
+  "product_name": "Puma Running Shoes",
+  "reviews": [
+    {
+      "user_id": 105,
+      "user_name": "Pedro",
+      "rating": 4,
+      "comment": "Buenos para ejercicio",
+      "date": "2025-01-18"
+    },
+    {
+      "user_id": 106,
+      "user_name": "Laura",
+      "rating": 5,
+      "comment": "Muy ligeros",
+      "date": "2025-01-19"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc7018d6caca1f7a544d6e"
+  },
+  "product_id": 4,
+  "product_name": "Reebok Classic",
+  "reviews": [
+    {
+      "user_id": 107,
+      "user_name": "Miguel",
+      "rating": 4,
+      "comment": "Muy buenos para uso diario",
+      "date": "2025-01-20"
+    },
+    {
+      "user_id": 108,
+      "user_name": "Sofia",
+      "rating": 5,
+      "comment": "Me encantaron",
+      "date": "2025-01-21"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc704bd6caca1f7a544d70"
+  },
+  "product_id": 5,
+  "product_name": "New Balance 574",
+  "reviews": [
+    {
+      "user_id": 109,
+      "user_name": "Andres",
+      "rating": 5,
+      "comment": "Muy cómodos",
+      "date": "2025-01-22"
+    },
+    {
+      "user_id": 110,
+      "user_name": "Valeria",
+      "rating": 4,
+      "comment": "Buen material",
+      "date": "2025-01-23"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc706cd6caca1f7a544d72"
+  },
+  "product_id": 6,
+  "product_name": "Under Armour Charged",
+  "reviews": [
+    {
+      "user_id": 111,
+      "user_name": "Fernando",
+      "rating": 4,
+      "comment": "Muy resistentes",
+      "date": "2025-01-24"
+    },
+    {
+      "user_id": 112,
+      "user_name": "Gabriela",
+      "rating": 5,
+      "comment": "Perfectos para entrenar",
+      "date": "2025-01-25"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc709dd6caca1f7a544d74"
+  },
+  "product_id": 7,
+  "product_name": "Asics Gel Contend",
+  "reviews": [
+    {
+      "user_id": 113,
+      "user_name": "Ricardo",
+      "rating": 4,
+      "comment": "Muy cómodos para correr",
+      "date": "2025-01-26"
+    },
+    {
+      "user_id": 114,
+      "user_name": "Elena",
+      "rating": 5,
+      "comment": "Excelente soporte",
+      "date": "2025-01-27"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc70bbd6caca1f7a544d76"
+  },
+  "product_id": 8,
+  "product_name": "Fila Disruptor",
+  "reviews": [
+    {
+      "user_id": 115,
+      "user_name": "Daniel",
+      "rating": 3,
+      "comment": "Buen diseño pero algo pesados",
+      "date": "2025-01-28"
+    },
+    {
+      "user_id": 116,
+      "user_name": "Patricia",
+      "rating": 4,
+      "comment": "Muy bonitos",
+      "date": "2025-01-29"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc70d9d6caca1f7a544d78"
+  },
+  "product_id": 9,
+  "product_name": "Converse Chuck Taylor",
+  "reviews": [
+    {
+      "user_id": 117,
+      "user_name": "Jorge",
+      "rating": 5,
+      "comment": "Clásicos y cómodos",
+      "date": "2025-01-30"
+    },
+    {
+      "user_id": 118,
+      "user_name": "Lucia",
+      "rating": 4,
+      "comment": "Muy buen estilo",
+      "date": "2025-01-31"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "69cc7102d6caca1f7a544d7a"
+  },
+  "product_id": 10,
+  "product_name": "Vans Old Skool",
+  "reviews": [
+    {
+      "user_id": 119,
+      "user_name": "Diego",
+      "rating": 5,
+      "comment": "Muy cómodos y clásicos",
+      "date": "2025-02-01"
+    },
+    {
+      "user_id": 120,
+      "user_name": "Camila",
+      "rating": 4,
+      "comment": "Excelente diseño",
+      "date": "2025-02-02"
+    }
+  ]
+}]
